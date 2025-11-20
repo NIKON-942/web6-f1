@@ -1,0 +1,256 @@
+@media screen and (max-width: 1100px) {
+    body {
+        min-width: 350px !important;
+    }
+
+    #row_container, #block1, #block7, #block5_main {
+        flex-direction: column !important;
+        text-align: center;
+    }
+}
+
+.blue {
+    background-color: #cbd7f0;
+}
+
+.orange {
+    background-color: #f9eada;
+}
+
+.green {
+    background-color: #eaf1de;
+}
+
+.white {
+    background-color: white;
+}
+
+.blue, .green, .orange, .white, body {
+    border: 1px solid black;
+    padding: 5px;
+}
+
+.div_flex {
+    display: flex;
+}
+
+body {
+    padding: 0;
+    margin: 1vh 1vw;
+    box-sizing: border-box;
+    min-height: 800px;
+    min-width: 1100px;
+}
+
+.flex_column {
+    flex-direction: column;
+}
+
+#row_container {
+    order: -2;
+}
+
+#block2 {
+    justify-content: center;
+    align-items: center;
+    flex: 0 0 13em;
+    order: -3;
+}
+
+#block2 ul {
+    padding: 0;
+}
+
+#block2 li {
+    list-style: none;
+    text-align: center;
+}
+
+#middle_column {
+    flex: 1 1 auto;
+    order: -2;
+}
+
+#right_column {
+    flex: 0 0 25em;
+    order: -1;
+}
+
+#block1, #block7 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#x, #y {
+    padding: 0 1em;
+    margin: 1em;
+    width: fit-content;
+    text-align: center;
+}
+
+#block1 {
+    order: -3;
+}
+
+#block7 {
+    order: -1;
+}
+
+#block1 p, #block7 p {
+    margin: 2em;
+}
+
+#block4 {
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    order: -2;
+    flex: 1 0 auto;
+}
+
+#block4 ol {
+    padding: 0 1em 0 2em;
+}
+
+#block3 {
+    flex: 0 0 3em;
+    align-items: center;
+    justify-content: center;
+    order: -2;
+}
+
+#block3 h2 {
+    margin: 0 1em;
+}
+
+#block6 {
+    justify-content: center;
+    align-items: center;
+    flex: 0 0 auto;
+    order: -1;
+}
+
+#block6 ul {
+    padding: 0;
+}
+
+#block5_main {
+    display: flex;
+    flex: 1 1 auto;
+    align-items: center;
+    order: -1;
+}
+
+.teams_image {
+    max-width: 200px;
+    height: auto;
+    order: -2;
+}
+
+#main_block {
+    padding: 1em;
+    align-content: center;
+    justify-items: center;
+    order: -1;
+}
+
+/* === Базові стилі для .toast, скопійовані з Bootstrap 5.1 === */
+
+#toast-container {
+    position: absolute;
+    z-index: 1050;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    /* --- ОНОВЛЕНІ РЯДКИ ДЛЯ ЦЕНТРУВАННЯ --- */
+    
+    /* 1. Позиціонуємо ВЕРХНІЙ ЛІВИЙ КУТ контейнера у центр батька */
+    top: 50%;
+    left: 50%;
+    
+    /* 2. "Зрушуємо" контейнер назад на 50% його ВЛАСНОЇ 
+       ширини і висоти, щоб ідеально відцентрувати */
+    transform: translate(-50%, -50%);
+}
+
+.toast {
+    width: 350px;
+    max-width: 100%;
+    font-size: 0.875rem;
+    background-color: #fff;
+    background-clip: padding-box;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+    border-radius: 0.25rem; /* 4px */
+}
+
+.toast-header {
+    display: flex;
+    align-items: center;
+    padding: 0.5rem 0.75rem;
+    color: #6c757d;
+    background-color: rgba(255, 255, 255, 0.85);
+    background-clip: padding-box;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    border-top-left-radius: calc(0.25rem - 1px);
+    border-top-right-radius: calc(0.25rem - 1px);
+}
+
+.toast-body {
+    padding: 0.75rem;
+}
+
+.me-auto {
+  margin-right: auto !important;
+}
+
+/* --- Додайте це у styles.css --- */
+
+/* * 1. Стилі для самої кнопки-хрестика (.btn-close)
+ * Це просто "коробка" для SVG-іконки.
+ */
+.btn-close {
+    box-sizing: content-box;
+    width: 1em;
+    height: 1em;
+    padding: 0.25em 0.25em;
+    color: #000;
+    background: transparent;
+    border: 0;
+    border-radius: 0.25rem;
+    opacity: 0.5;
+    /* Іконка хрестика (SVG) */
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23000'%3e%3cpath d='M.293.293a1 1 0 011.414 0L8 6.586 14.293.293a1 1 0 111.414 1.414L9.414 8l6.293 6.293a1 1 0 01-1.414 1.414L8 9.414l-6.293 6.293a1 1 0 01-1.414-1.414L6.586 8 .293 1.707a1 1 0 010-1.414z'/%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 1em auto;
+}
+
+/* 2. Ефект при наведенні */
+.btn-close:hover {
+    opacity: 1;
+    cursor: pointer;
+}
+
+/* * 3. Оновлення для .toast-header
+ * Ми кажемо йому бути flex-контейнером, 
+ * щоб "розкидати" заголовок і хрестик по боках.
+ */
+.toast-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Найважливіший рядок! */
+    padding: 0.5rem 0.75rem;
+    color: #6c757d;
+    background-color: rgba(255, 255, 255, 0.85);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* --- Додайте це у styles.css --- */
+
+.toast-header small {
+    color: #6c757d; /* Колір "muted" (приглушений), як у Bootstrap */
+    margin-left: 0.5rem; /* Відступ зліва від заголовка */
+}
